@@ -14,6 +14,17 @@ struct BinaryTreeNode {
        }
 };
 
+void inOrder(BinaryTreeNode* root) {
+      
+     if(root == nullptr) {
+        return;
+     }
+     
+     inOrder(root->left);
+     cout << root->data << " ";
+     inOrder(root->right);
+}
+
 int main() {
 
 
