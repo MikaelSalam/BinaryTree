@@ -46,6 +46,23 @@ void postOrder(BinaryTreeNode* root) {
      postOrder(root->right);
      cout << root->data << " ";
 }
+
+void levelOrder(BinaryTreeNode* root) {
+     
+     if(root == nullptr) {
+       return;
+     }
+
+     queue<BinaryTreeNode*> q;
+     q.push(root);
+     while(!q.empty()) {
+          BinaryTreeNode* current = q.front();
+          q.pop();
+          cout << current->data << " ";
+          if (current->left) q.push(current->left);
+          if (current->right) q.push(current->right);
+     }
+}
 int main() {
 
 
