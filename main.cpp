@@ -35,6 +35,17 @@ void preOrder(BinaryTreeNode* root) {
      preOrder(root->left);
      preOrder(root->right);
 }
+
+void postOrder(BinaryTreeNode* root) {
+    
+     if(root == nullptr) {
+       return;
+     }
+
+     postOrder(root->left);
+     postOrder(root->right);
+     cout << root->data << " ";
+}
 int main() {
 
 
